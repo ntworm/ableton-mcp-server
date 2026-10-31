@@ -164,7 +164,7 @@ If you operate from **WSL2**, point the MCP client at the Windows binary so loop
 ### Optional private groove seed
 
 The curated groove corpus is **not** part of this wheel, the MCP bundle, or any
-other distributed package, and nothing is downloaded at install time or later.
+other distributed package. No groove corpus is downloaded at install time or later.
 The server starts normally and exposes all 97 tools without a corpus; only the
 corpus-backed operations need one.
 
