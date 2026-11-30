@@ -83,7 +83,7 @@ def test_server_json_declares_a_single_mcpb_package() -> None:
 
 
 def test_wheel_url_and_version_derivation() -> None:
-    tag = "v0.8.1-rc1"
+    tag = f"v{__version__}-rc1"
     wheel_name = f"ableton_mcp_server-{__version__}-py3-none-any.whl"
     url = wheel_url(tag, wheel_name)
     assert url == (

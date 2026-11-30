@@ -38,8 +38,8 @@ the following hold simultaneously:
    or by a cleanup/restore readback mismatch — blocks promotion.
 2. **The selected profile set equals the full baseline set**
    (``offline``, ``composed``, ``tcp_reads``, ``websocket_reads``,
-   ``mutations``). Partial profiles (e.g. ``tcp_reads`` alone) never
-   claim ``release_ready`` regardless of the row mix.
+   ``capability``, ``mutations``, ``quit``: ``BASELINE_PROBE_GROUPS``).
+   Partial profiles (e.g. ``tcp_reads`` alone) never claim ``release_ready`` regardless of the row mix.
 3. ``fire_clip=True`` was passed to the runner.
    Without the flag the ``fire_clip`` row is recorded as
    ``environment_unavailable`` and ``release_ready`` is permanently

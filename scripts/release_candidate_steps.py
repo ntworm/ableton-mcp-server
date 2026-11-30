@@ -134,10 +134,10 @@ def _write_install_md(output_directory: Path, *, version: str, stable: bool) -> 
         "2. Ensure the installed files match the hashes in `SHA256SUMS`.\n"
         "3. Run the following status commands to check the installation:\n"
         "```\n"
-        ".venv-win\\Scripts\\ableton-mcp.exe install-status --json\n"
-        ".venv-win\\Scripts\\ableton-mcp.exe doctor --json\n"
+        "ableton-mcp install-status --json\n"
+        "ableton-mcp doctor --json\n"
         "```\n\n"
-        "Then open the disposable Set `TESTE_CODEX` and run the gated "
+        "Then open a disposable Live Set and run the gated "
         "baseline certification (owner-driven; see RELEASE-NOTES.md).\n"
     )
     out = output_directory / "INSTALL.md"
